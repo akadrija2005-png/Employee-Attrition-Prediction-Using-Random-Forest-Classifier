@@ -91,9 +91,10 @@ These are associations in the data, not proof of cause.
 |---|---|
 | 🐍 Programming | Python |
 | 📊 Data analysis | pandas, NumPy, SciPy |
-| 🎨 Visualization | Matplotlib, Seaborn, Plotly |
+| 🎨 Visualization | Matplotlib, Seaborn |
 | 🤖 Machine learning | scikit-learn |
-| ⚖️ Imbalance handling | imbalanced-learn (SMOTE) |
+| ⚖️ Imbalance handling | imbalanced-learn (SMOTE, SMOTENC) |
+| 🔍 Explainability | SHAP |
 | 💻 Environment | Jupyter Notebook / Google Colab |
 
 ## 🚀 How to Run
