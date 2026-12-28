@@ -112,7 +112,11 @@ cd Employee-Attrition-Prediction-Using-Random-Forest-Classifier
 pip install pandas numpy matplotlib seaborn plotly scipy scikit-learn imbalanced-learn shap jupyter
 ```
 
-3. Make sure the dataset is named `HR_Employee_Attrition.csv` and sits in the same folder as the notebook.
+3. In the notebook, set the dataset file name in the loading cell:
+
+```python
+attrition = pd.read_csv('DATASET_HR_Employee_Attrition.csv')
+```
 
 4. Open the notebook and run all cells:
 
@@ -125,7 +129,7 @@ jupyter notebook DS__ENTHUSIASTS.ipynb
 | File | Description |
 |---|---|
 | [DS__ENTHUSIASTS.ipynb](DS__ENTHUSIASTS.ipynb) | Full analysis and modelling |
-| [HR_Employee_Attrition.csv](HR_Employee_Attrition.csv) | Dataset |
+| [DATASET_HR_Employee_Attrition.csv](DATASET_HR_Employee_Attrition.csv) | Dataset |
 | [DS ENTHUSIASTS(SEM 5).pdf](DS%20ENTHUSIASTS%28SEM%205%29.pdf) | Presentation (PDF) |
 | [DS ENTHUSIASTS(SEM 5).pptx](DS%20ENTHUSIASTS%28SEM%205%29.pptx) | Presentation (PowerPoint) |
 | README.md | Project overview |
